@@ -1,0 +1,161 @@
+.sidebar-container {
+  width: 330px !important;
+  height: 100vh;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  background-color: #111111;
+  color: white;
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #282828;
+}
+
+.sidebar-item-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar-item-img {
+  font-size: 1.5rem;
+}
+
+.sidebar-icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.libary {
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.sidebar-tabs {
+  display: flex;
+  border-bottom: 1px solid #282828;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.sidebar-tab {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.sidebar-tab:hover {
+  text-decoration: underline;
+}
+
+.sidebar-search {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #282828;
+}
+
+.sidebar-search-icon {
+  font-size: 1.5rem;
+}
+
+.sidebar-search-input {
+  background: none;
+  border: none;
+  color: white;
+  flex-grow: 1;
+  margin: 0 10px;
+  outline: none;
+}
+
+.sidebar-scroll {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 10px 0;
+}
+
+.sidebar-scroll::-webkit-scrollbar {
+  background: transparent;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: transparent;
+}
+
+.sidebar-scroll:hover::-webkit-scrollbar-thumb {
+  background: #5f5e5e;
+}
+
+.create-playlist {
+  background-color: #181818;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.create-playlist h4 {
+  color: #fff;
+  font-size: 15px;
+}
+
+.create-playlist p {
+  color: #b3b3b3;
+  font-size: 12px;
+  margin: 12px 0;
+}
+
+.create-playlist button {
+  padding: 8px 15px;
+  border: 0;
+  outline: 0;
+  border-radius: 20px;
+  font-weight: 600;
+  background-color: #1db954;
+  color: white;
+  cursor: pointer;
+}
+
+.sidebar-button {
+  padding: 10px 20px;
+  background-color: white;
+  font-size: 0.9375rem;
+  color: black;
+  border-radius: 9999px;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+.sidebar-library {
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sidebar-icons {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sidebar-library p {
+  margin-left: 0.5rem;
+}
+
+.sidebar-library-img {
+  width: 20px;
+  height: 20px;
+}
+
+.sidebar-icons-img {
+  width: 20px; 
+  height: 20px;
+}

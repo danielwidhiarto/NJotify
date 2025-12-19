@@ -1,0 +1,55 @@
+.notification-settings {
+    background-color: #121212;
+    color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    margin: auto;
+    font-family: Arial, sans-serif;
+  }
+  
+  .notification-settings h2 {
+    margin-bottom: 20px;
+  }
+  
+  .notification-settings p {
+    margin-bottom: 20px;
+  }
+  
+  .setting {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+  
+  .setting div:first-child {
+    font-weight: bold;
+  }
+  
+  label {
+    margin-right: 15px;
+  }
+  
+  .buttons {
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  .save-button, .cancel-button {
+    background-color: #1DB954;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .cancel-button {
+    background-color: #535353;
+  }
+  

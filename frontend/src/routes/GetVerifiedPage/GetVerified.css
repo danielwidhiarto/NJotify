@@ -1,0 +1,117 @@
+/* GetVerified.css */
+
+/* General container styling */
+.get-verified-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+  }
+  
+  .content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  .back-button {
+    align-self: flex-start;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #007bff;
+    margin-bottom: 20px;
+  }
+  
+  .upload-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 2px dashed #ccc;
+    padding: 20px;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    text-align: center;
+  }
+  
+  .upload-banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+  }
+  
+  .upload-banner input[type="file"] {
+    display: none;
+  }
+  
+  .image-preview {
+    max-width: 100%;
+    max-height: 200px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+  }
+  
+  .info-section {
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+  }
+  
+  .role,
+  .about-you {
+    margin-bottom: 20px;
+  }
+  
+  .role label,
+  .about-you label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+  }
+  
+  textarea {
+    width: 100%;
+    height: 100px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    resize: vertical;
+  }
+  
+  .actions {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .cancel-button,
+  .verify-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+  .cancel-button {
+    background-color: #6c757d;
+  }
+  
+  .verify-button {
+    background-color: #007bff;
+  }
+  
+  .cancel-button:hover,
+  .verify-button:hover {
+    opacity: 0.8;
+  }
+  

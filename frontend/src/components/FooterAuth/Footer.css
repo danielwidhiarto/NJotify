@@ -1,0 +1,32 @@
+.footer {
+  background-color: #1a1a1a;
+  color: white;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 75px;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  color: #a7a7a7;
+  font-size: 15px;
+}
+
+.footer-links a {
+  color: #a7a7a7;
+  margin: 0 30px;
+  text-decoration: none;
+}

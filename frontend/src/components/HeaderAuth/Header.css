@@ -1,0 +1,19 @@
+.header {
+    background-color: #1a1a1a;
+    color: white;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  .logo-container {
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo {
+    height: 75px;
+  }

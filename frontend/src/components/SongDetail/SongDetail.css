@@ -1,0 +1,48 @@
+
+.song-detail {
+    display: flex;
+    color: white;
+    background-color: #181818;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+  }
+  
+  .album-cover img {
+    width: 100px;
+    height: 100px;
+    border-radius: 4px;
+  }
+  
+  .song-info {
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .song-info h1 {
+    font-size: 18px;
+    margin: 0;
+  }
+  
+  .song-info h2 {
+    font-size: 16px;
+    color: #b3b3b3;
+    margin: 5px 0 15px 0;
+  }
+  
+  .artist-info, .credits, .queue-info {
+    margin-bottom: 10px;
+  }
+  
+  .artist-info h3, .credits h4 {
+    font-size: 14px;
+    margin: 0 0 5px 0;
+  }
+  
+  .artist-info p, .credits p, .queue-info p {
+    font-size: 12px;
+    color: #b3b3b3;
+    margin: 0;
+  }
+  
